@@ -27,7 +27,7 @@ export default function Home() {
         <PortfolioNavbar /> 
         <Hero />
         <About />
-        <SkillsProficiency />
+        {/* <SkillsProficiency /> */}
       
         <ProjectsExperience />
         <EducationSection />
